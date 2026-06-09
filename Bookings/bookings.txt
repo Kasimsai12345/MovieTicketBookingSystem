@@ -1,0 +1,70 @@
+Customer : Neelapu
+
+Movie : OG
+
+Show : 2:00 PM
+
+Tickets : 3
+
+Amount : 600
+
+Remaining Balance : 4400
+
+Date : 2026-06-09
+
+-----------------------------------
+
+Customer : Neelapu
+
+Movie : OG
+
+Theater : PVR
+
+Show : 2:00 PM
+
+Tickets : 3
+
+Amount : 600
+
+Remaining Balance : 4400
+
+Date : 2026-06-09
+
+-----------------------------------
+
+Customer : Neelapu
+
+Movie : Pushpa 2
+
+Theater : PVR
+
+Show : 2:00 PM
+
+Tickets : 2
+
+Amount : 500
+
+Remaining Balance : 4500
+
+Date : 2026-06-09
+
+-----------------------------------
+
+Customer : Kasim Sai
+
+Movie : Salaar
+
+Theater : PVR
+
+Show : 10:00 AM
+
+Tickets : 2
+
+Amount : 440
+
+Remaining Balance : 4560
+
+Date : 2026-06-09
+
+-----------------------------------
+

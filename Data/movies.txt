@@ -1,0 +1,4 @@
+1|OG|Telugu|180|200
+2|Pushpa 2|Telugu|190|250
+3|Salaar|Telugu|175|220
+3|Devara|Telugu|5000|300
